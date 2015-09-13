@@ -101,7 +101,7 @@ Para terminar, espero que la librería pueda serte de utilidad.
 
 ... Casi lo olvido, para accesar a los elementos individuales de la matriz (celdas):
 
-```
+```c++
 int main() {
   Matrix<int> unos(4, 10, 1); // Matriz de unos de 4 X 10
   for (int i = 0; i < unos.getRows(); i++) {
@@ -114,5 +114,3 @@ int main() {
   // Ahora 'unos' es 'ceros'
 }
 ```
-
-Christian González - Estudiante de ing. en computación - Programador apasionado.
