@@ -1,1 +1,1 @@
-Christian González - Estudiante de ing. en computación - Programador apasionado.
+### Christian González - Estudiante de ing. en computación - Programador apasionado.
