@@ -1,1 +1,2 @@
-### Christian González - Estudiante de ing. en computación - Programador apasionado.
+#### Christian González - Computer engineering student.
+#### Passionate programmer.
