@@ -4,11 +4,11 @@ Pero en realidad me he dado cuenta que podría ser de gran ayuda para estudiante
 
 Toma por ejemplo el siguiente código en matlab:
 
-`
+```
 matriz1 = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]; // valores double por default
 matriz2 = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
 display(matrix1 + matrix2); // Imagina cualquier operación matricial como ésta
-`
+```
 
 El código de arriba es solo un ejemplo del tipo de cosas que se pueden hacer usando características 'elegantes' de lenguajes como python (con numpy) o el lenguaje 'm' de scripting the matlab.
 
@@ -16,7 +16,7 @@ Entonces, por qué no crear algo de ese nivel de abstracción en C++ usando las 
 
 Después de algunas horas codificando mi idea, ahora puedes hacer lo siguiente (lo mismo que el código de mas arriba pero en C++):
 
-`
+```
 #include <iostream>
 #include "matrices.h"
 
@@ -28,13 +28,13 @@ int main() {
   cout << matriz1 + matriz2 << endl; // Matrix<int> + matrix<double> = matrix<double> 
   return 0;
 }
-`
+```
 
 En éste momento tal ves estés diciendo: "Eso no es tan impresionante"; pero como la clase "Matrix" es un tipo parametrizado, las posibilidades son geniales, y esto es porque te permite hacer operaciones con matrices, aún si son de diferentes tipos.
 
 Imagina que has creado un modelo para representar polinomios y hacer operaciones con ellos:
 
-`
+```
 // ... Polinomios.h
 
 struct Monomio {
@@ -69,11 +69,11 @@ std::ostream& operator<<(ostream& salida, const Polinomio&) {
   // Code to perform the standard character output
   return out;
 }
-`
+```
 
 Ahora supón que necesitas o quieres obtener los "eigen valores" de una matriz cuadrada, probablemente estarás creado una elegante implementación como ésta:
 
-`
+```
 #include <iostream>
 #include "matrices.h"
 #include "polinomios.h"
@@ -95,13 +95,13 @@ int main() {
 
   return 0;
 }
-`
+```
 
 Para terminar, espero que la librería pueda serte de utilidad.
 
 ... Casi lo olvido, para accesar a los elementos individuales de la matriz (celdas):
 
-`
+```
 int main() {
   Matrix<int> unos(4, 10, 1); // Matriz de unos de 4 X 10
   for (int i = 0; i < unos.getRows(); i++) {
@@ -113,6 +113,6 @@ int main() {
   }
   // Ahora 'unos' es 'ceros'
 }
-`
+```
 
 Christian González - Estudiante de ing. en computación - Programador apasionado.
