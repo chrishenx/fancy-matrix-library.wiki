@@ -4,7 +4,7 @@ Pero en realidad me he dado cuenta que podría ser de gran ayuda para estudiante
 
 Toma por ejemplo el siguiente código en matlab:
 
-```
+```c++
 matriz1 = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]; // valores double por default
 matriz2 = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
 display(matrix1 + matrix2); // Imagina cualquier operación matricial como ésta
@@ -16,7 +16,7 @@ Entonces, por qué no crear algo de ese nivel de abstracción en C++ usando las 
 
 Después de algunas horas codificando mi idea, ahora puedes hacer lo siguiente (lo mismo que el código de mas arriba pero en C++):
 
-```
+```c++
 #include <iostream>
 #include "matrices.h"
 
@@ -34,7 +34,7 @@ En éste momento tal ves estés diciendo: "Eso no es tan impresionante"; pero co
 
 Imagina que has creado un modelo para representar polinomios y hacer operaciones con ellos:
 
-```
+```c++
 // ... Polinomios.h
 
 struct Monomio {
@@ -73,7 +73,7 @@ std::ostream& operator<<(ostream& salida, const Polinomio&) {
 
 Ahora supón que necesitas o quieres obtener los "eigen valores" de una matriz cuadrada, probablemente estarás creado una elegante implementación como ésta:
 
-```
+```c++
 #include <iostream>
 #include "matrices.h"
 #include "polinomios.h"
