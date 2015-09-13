@@ -4,15 +4,19 @@ Then I realised that students or professors would find the library a good tool f
 
 Take for instance the following matlab's code:
 
+```c++
 matrix1 = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]; % doubles by default
 matrix2 = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
 display(matrix1 + matrix2); % Imagine any matrices operation like this
+```
+
 The above is just an example of what kind of things one can do using 'fancy' features from languajes like python, using numpy, or the matlabs scripting language.
 
 So, why not to create something of this level of abstraction in C++ using the great features from the C++ 11 standard.
 
 After some hours coding my idea, now you can do the following (this is the same that the previous code but in C++):
 
+```c++
 #include <iostream>
 #include "matrices.h"
 
@@ -24,10 +28,13 @@ int main() {
   cout << matrix1 + matrix2 << endl; // Matrix<int> + matrix<double> = matrix<double> 
   return 0;
 }
+```
+
 Maybe you would be saying : "That is not too awesome"; but since the Matrix class is a parameterized type, the possibilities are wonderful, and that is because allows you to do operations with Matrices of different types.
 
 Imagine you have created a model of polynomials:
 
+```c++
 // ... polynomials.h
 
 struct Monomial {
@@ -61,8 +68,11 @@ std::ostream& operator<<(ostream& out, const Polynomial&) {
   // Code to perform the standard character output
   return out;
 }
+```
+
 Now, suppose you want to obtain the "Eigen values" from a squared Matrix, so maybe you will be creating a fancy implementation like this:
 
+```c++
 #include <iostream>
 #include "matrices.h"
 #include "polynomials.h"
@@ -84,10 +94,13 @@ int main() {
 
   return 0;
 }
+```
+
 To finish with, I hope the library will be useful for you.
 
 ... I almost forget it, in order to acces to the individual elements of a Matrix (the cells):
 
+```c++
 int main() {
   Matrix<int> ones(4, 10, 1); // 4 by 10 matrix of ones
   for (int i = 0; i < ones.getRows(); i++) {
@@ -99,4 +112,4 @@ int main() {
   }
   // Now ones is zeros
 }
-Christian González - Computer engineering student - Passionate programmer
+```
